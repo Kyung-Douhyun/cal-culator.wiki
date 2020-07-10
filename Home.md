@@ -7,6 +7,4 @@
 6. 팀 룰 / 커밋 룰
 7. 참고 레퍼런스
 
-![2124EB435191C3E02F](https://user-images.githubusercontent.com/58412533/86084744-98f33780-bad8-11ea-82ea-fa2a2ca4b8ac.png)
-
 
