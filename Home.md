@@ -10,7 +10,7 @@ Spoonacular API를 사용하여 검색한 음식의 주 영양소(탄수화물, 
 ## 팀원 소개 :
 ### 경두현:
 ### 김소현: https://github.com/sokim1616
-### 김준섭:
+### 김준섭: https://github.com/JunSeobKim
 ### 최원준: https://github.com/Jaeja-Phil
 
 Cal-culator 프로젝트의 와이어프레임, DB설계, 스키마/아키텍쳐 등 자세한 사항은
