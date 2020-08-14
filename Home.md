@@ -1,4 +1,4 @@
-# Welcome to the im20-project-cal-culator wiki!
+# Welcome to the cal-culator wiki!
 ## 프로젝트 기획서 :
 ### Cal-Culator는....
 유저가 식단을 관리할 수 있게끔 도와주는 웹 어플리케이션 입니다.
